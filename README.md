@@ -1,6 +1,6 @@
 # arkouda
 
-[![CI](https://github.com/manuelmauro/arkouda/actions/workflows/ci.yml/badge.svg)](https://github.com/manuelmauro/arkouda/actions/workflows/ci.yml)
+[![CI](https://github.com/nuts-and-bolts-dev/arkouda/actions/workflows/ci.yml/badge.svg)](https://github.com/nuts-and-bolts-dev/arkouda/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/arkouda.svg)](https://crates.io/crates/arkouda)
 
 **AI-native CLI for architecture decisions and product requirements — built for AI coding agents.**
@@ -17,7 +17,7 @@ Documents are stored as an **[Open Knowledge Format][okf] (OKF) v0.2 knowledge b
 
 ```bash
 # Quick install (downloads a release binary, falls back to cargo)
-curl -sSfL https://raw.githubusercontent.com/manuelmauro/arkouda/main/install.sh | sh
+curl -sSfL https://raw.githubusercontent.com/nuts-and-bolts-dev/arkouda/main/install.sh | sh
 
 # Or from crates.io
 cargo install arkouda
@@ -293,7 +293,7 @@ See [`docs/adr/telemetry-for-agent-command-invocations.md`](docs/adr/telemetry-f
 
 ## Agent skill
 
-[`skills/use-arkouda/SKILL.md`](skills/use-arkouda/SKILL.md) is a portable, [skilo](https://github.com/manuelmauro/skilo)-validated agent skill — drop it into any project that uses arkouda. It teaches an AI coding agent to:
+[`skills/use-arkouda/SKILL.md`](skills/use-arkouda/SKILL.md) is a portable, [skilo](https://github.com/nuts-and-bolts-dev/skilo)-validated agent skill — drop it into any project that uses arkouda. It teaches an AI coding agent to:
 
 - **Before deciding or building** — search what is already recorded (`arkouda list | xargs rg -i <topic>`) so the agent doesn't redo a debate that's already in the file, unknowingly undo a deliberate decision, or build something the requirements already rule out.
 - **After deciding** — capture the outcome with `arkouda new "<title>" --description "<one-line decision summary>"` and run `arkouda check` to verify it validates.
@@ -307,7 +307,7 @@ The skill is repo-agnostic: it discovers paths via `arkouda list` rather than ha
 ```yaml
 - name: Validate decision and requirements documents
   run: |
-    curl -sSfL https://raw.githubusercontent.com/manuelmauro/arkouda/main/install.sh | sh
+    curl -sSfL https://raw.githubusercontent.com/nuts-and-bolts-dev/arkouda/main/install.sh | sh
     arkouda check
 ```
 

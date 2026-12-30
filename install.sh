@@ -2,14 +2,14 @@
 # shellcheck shell=sh
 #
 # Arkouda install script
-# Run with: curl -sSfL https://raw.githubusercontent.com/manuelmauro/arkouda/main/install.sh | sh
+# Run with: curl -sSfL https://raw.githubusercontent.com/nuts-and-bolts-dev/arkouda/main/install.sh | sh
 #
 # This script installs arkouda to ~/.cargo/bin (if cargo is available) or ~/.local/bin
 # It will attempt to download a pre-built binary first, falling back to cargo install
 
 set -e
 
-REPO="manuelmauro/arkouda"
+REPO="nuts-and-bolts-dev/arkouda"
 BINARY_NAME="arkouda"
 
 # Colors for output (only if terminal supports it)

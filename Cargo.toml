@@ -6,8 +6,8 @@ description = "AI-native CLI for architecture decisions and product requirements
 license = "MIT OR Apache-2.0"
 keywords = ["adr", "prd", "ai-agents", "llm", "architecture"]
 categories = ["command-line-utilities", "development-tools"]
-repository = "https://github.com/manuelmauro/arkouda"
-homepage = "https://github.com/manuelmauro/arkouda"
+repository = "https://github.com/nuts-and-bolts-dev/arkouda"
+homepage = "https://github.com/nuts-and-bolts-dev/arkouda"
 readme = "README.md"
 
 [dependencies]
