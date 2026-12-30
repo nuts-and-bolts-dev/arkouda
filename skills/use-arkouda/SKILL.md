@@ -70,7 +70,7 @@ Three principles shape arkouda's behaviour, and explain why some defaults look m
 - **Primary-section defaults.** `arkouda list` prints one path per line (no header, no padding) so it pipes cleanly. Each type has one section carrying its substance, so `arkouda section <id>` with no section name prints that one — `## Decision` for an ADR, `## Requirements` for a PRD. Supporting sections are named explicitly.
 - **Standard format over bespoke.** Documents are stored as OKF concepts, and a concept's `type` is a frontmatter field, so any OKF-aware consumer can read them and one bundle can hold both types.
 
-The source rationale lives in arkouda's own repo, in the ADRs [`defer-to-unix-tools`](https://github.com/manuelmauro/arkouda/blob/main/docs/adr/defer-to-unix-tools.md), [`ls-style-list-and-decision`](https://github.com/manuelmauro/arkouda/blob/main/docs/adr/ls-style-list-and-decision.md), [`adopt-okf`](https://github.com/manuelmauro/arkouda/blob/main/docs/adr/adopt-okf.md), and [`support-product-requirements-documents`](https://github.com/manuelmauro/arkouda/blob/main/docs/adr/support-product-requirements-documents.md).
+The source rationale lives in arkouda's own repo, in the ADRs [`defer-to-unix-tools`](https://github.com/nuts-and-bolts-dev/arkouda/blob/main/docs/adr/defer-to-unix-tools.md), [`ls-style-list-and-decision`](https://github.com/nuts-and-bolts-dev/arkouda/blob/main/docs/adr/ls-style-list-and-decision.md), [`adopt-okf`](https://github.com/nuts-and-bolts-dev/arkouda/blob/main/docs/adr/adopt-okf.md), and [`support-product-requirements-documents`](https://github.com/nuts-and-bolts-dev/arkouda/blob/main/docs/adr/support-product-requirements-documents.md).
 
 ## Where documents live
 
